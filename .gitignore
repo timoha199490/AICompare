@@ -1,0 +1,5 @@
+.env
+prompt_result.txt
+__pycache__/
+*.pyc
+/.idea/

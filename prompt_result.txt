@@ -1,0 +1,19 @@
+PROMPT
+============================================================
+Explain what artificial intelligence is in 3-4 sentences in simple terms.
+
+ANTHROPIC (claude-opus-4-6)
+============================================================
+Response time: 5.35s
+
+Artificial intelligence (AI) is technology that allows computers and machines to perform tasks that normally require human thinking, such as learning, problem-solving, and making decisions. It works by processing large amounts of data and recognizing patterns to make predictions or carry out actions. You interact with AI every day through things like voice assistants, movie recommendations, and search engines. Essentially, it's about teaching machines to mimic aspects of human intelligence, even though they don't truly "think" or "understand" the way people do.
+
+OPENAI (gpt-4o)
+============================================================
+Response time: 3.42s
+
+Artificial intelligence (AI) is a branch of computer science that focuses on creating machines or systems that can perform tasks that usually require human intelligence. This includes abilities like learning from experience, recognizing patterns, understanding language, and making decisions. AI systems use algorithms and large amounts of data to improve their performance over time. Essentially, AI aims to mimic human cognitive functions to solve problems or automate tasks.
+
+SUMMARY
+============================================================
+Faster: OpenAI (by 1.93s)
